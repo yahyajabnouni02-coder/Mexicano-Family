@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from familymexicano.github.io/Family-Mexicano/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 25 Feb 2026 20:42:00 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Family Mexicano</title>
+
+  <!-- ✅ Favicon added here -->
+  <link rel="icon" type="image/x-icon" href="assets/icon.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="assets/logo.png" alt="Family Mexicano Logo" />
+      </div>
+    <ul>
+      <li><a href="index-2.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="#apply">Join Family</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Video Background -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>MX</h1>
+    <p>La Familia lo es Todo</p>
+    <a href="#apply" class="cta-button">JOIN FAMILY</a>
+  </div>
+  <video autoplay muted loop id="background-video" playsinline>
+    <source src="assets/bg-video.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+</section>
+
+
+  <!-- Application Section -->
+  <section id="apply" class="apply-section">
+  <h2>Application Form</h2>
+
+  <form id="apply-form">
+    <!-- السؤال 1: Discord ID -->
+    <input
+      type="text"
+      id="discord-id"
+      name="discord-id"
+      placeholder="Discord ID"
+      required
+    />
+
+    <!-- السؤال 2: Discord Name -->
+    <input
+      type="text"
+      id="discord-name"
+      name="discord-name"
+      placeholder="Discord Name"
+      required
+    />
+
+    <!-- السؤال 3: Name IRL -->
+    <input
+      type="text"
+      id="name-irl"
+      name="name-irl"
+      placeholder="Name IRL (In Real Life)"
+      required
+    />
+
+    <!-- السؤال 4: Age IRL -->
+    <input
+      type="number"
+      id="age-irl"
+      name="age-irl"
+      placeholder="Age IRL"
+      required
+    />
+
+    <!-- السؤال 5: Name RP -->
+    <input
+      type="text"
+      id="name-rp"
+      name="name-rp"
+      placeholder="Name RP (Roleplay)"
+      required
+    />
+
+    <!-- السؤال 6: هل لعبت في Family قبل؟ -->
+    <textarea
+      id="l3abt-fi-family"
+      name="l3abt-fi-family"
+      placeholder="Have you played in Family before?"
+      required
+    ></textarea>
+
+    <!-- السؤال 7: Phone or PC player? -->
+    <select id="player-type" name="player-type" required>
+      <option value="phone">Phone Player</option>
+      <option value="pc">PC Player</option>
+    </select>
+
+    <!-- السؤال 8: Character Backstory -->
+    <textarea
+      id="charctere-backstory"
+      name="charctere-backstory"
+      placeholder="Character Backstory"
+      required
+    ></textarea>
+
+    <!-- السؤال 9: Massive Kill -->
+    <textarea
+      id="massive-kill"
+      name="massive-kill"
+      placeholder="Massive Kill (Tell us about your kills)"
+      required
+    ></textarea>
+
+    <!-- السؤال 10: Mass RP -->
+    <textarea
+      id="mass-rp"
+      name="mass-rp"
+      placeholder="Mass RP (Tell us about your roleplay experience)"
+      required
+    ></textarea>
+
+    <!-- السؤال 11: Value of Life -->
+    <textarea
+      id="value-of-life"
+      name="value-of-life"
+      placeholder="What is your value of life in the game?"
+      required
+    ></textarea>
+
+    <!-- السؤال 12: Team Kill -->
+    <textarea
+      id="team-kill"
+      name="team-kill"
+      placeholder="Have you ever committed a Team Kill?"
+      required
+    ></textarea>
+
+    <!-- السؤال 13: Win RP -->
+    <textarea
+      id="win-rp"
+      name="win-rp"
+      placeholder="Have you won in RP before? Tell us about it."
+      required
+    ></textarea>
+
+    <!-- السؤال 14: الفرق بين Red Zone و Green Zone -->
+    <textarea
+      id="red-green-zone-difference"
+      name="red-green-zone-difference"
+      placeholder="What is the difference between Red Zone and Green Zone?"
+      required
+    ></textarea>
+
+    <!-- السؤال 15: Meta gaming + Free loot + DM + Combat Logging -->
+    <textarea
+      id="meta-gaming-explanation"
+      name="meta-gaming-explanation"
+      placeholder="What do you understand by the following terms: Meta gaming, Free loot, DM, Combat Logging?"
+      required
+    ></textarea>
+
+    <!-- إرسال النموذج -->
+    <button type="submit" class="cta-button">Submit Application</button>
+  </form>
+
+  <div id="response-message"></div>
+</section>
+
+<!-- Footer Section -->
+<footer class="custom-footer">
+  <p>© 2025 Family Mexicano
+</p>
+</footer>
+
